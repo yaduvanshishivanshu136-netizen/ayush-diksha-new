@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fff0f6"><title>Admin · 1712</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/admin.css">
+</head>
+<body>
+<header class="admin-top"><a href="/" class="brand">1712 <span>♡</span></a><span>AYUSH × DIKSHA · CONTROL ROOM</span><a href="/" class="back-link">View website ↗</a></header>
+<main class="admin-shell">
+<section id="admin-login" class="panel" style="max-width:460px;margin:4rem auto;display:none">
+<h1>Admin sign in</h1><p>Sign in to manage your AYUSH × DIKSHA website.</p>
+<form id="admin-login-form" class="settings-grid"><label>Username<input name="username" autocomplete="username" required></label><label>Password<input name="password" type="password" autocomplete="current-password" required></label><button class="primary">Sign in</button><p id="login-status" class="message"></p></form></section>
+<section id="dashboard" class="hidden">
+<div class="dash-heading"><div><div class="eyebrow">YOUR CONTROL ROOM</div><h1>Admin dashboard</h1><p>Everything in your surprise, in one place.</p></div></div>
+<div class="tabs"><button class="tab active" data-tab="content">Content & uploads</button><button class="tab" data-tab="memories">Memories</button><button class="tab" data-tab="feedback">Diksha's feedback</button></div>
+<div id="tab-content" class="tab-page">
+<div class="panel"><h2>Personalise the experience</h2><form id="settings-form" class="settings-grid">
+<label>Website title<input name="title"></label><label>Subtitle<input name="subtitle"></label><label class="wide">Welcome heading<input name="welcomeMessage"></label><label class="wide">Final letter<textarea name="finalLetter" rows="4"></textarea></label><label class="wide">Scratch-card reveal message<input name="scratchMessage"></label><button class="primary">Save text changes</button><p id="settings-status" class="message"></p>
+</form></div>
+<div class="upload-grid">
+<div class="panel"><h2>Background music</h2><p>MP3, M4A or OGG. The song loops while playing. Visitors tap the music button to start it.</p><form class="upload-form" data-kind="music"><input type="file" name="file" accept="audio/*" required><button class="primary">Upload song</button></form><p class="message" id="music-status"></p></div>
+<div class="panel"><h2>Anniversary video</h2><p>Upload your special greeting video. Diksha can play and download it.</p><form class="upload-form" data-kind="anniversaryVideo"><input type="file" name="file" accept="video/*" required><button class="primary">Upload video</button></form><p class="message" id="anniversaryVideo-status"></p></div>
+<div class="panel"><h2>16:9 cinema video</h2><p>Upload a landscape video for the dedicated cinema section.</p><form class="upload-form" data-kind="cinemaVideo"><input type="file" name="file" accept="video/*" required><button class="primary">Upload cinema video</button></form><p class="message" id="cinemaVideo-status"></p></div>
+<div class="panel"><h2>Add a memory</h2><p>Upload a photo or video with a title and a small caption.</p><form class="upload-form memory-upload" data-kind="memory"><input type="text" name="title" maxlength="100" placeholder="Memory title"><input type="text" name="caption" maxlength="500" placeholder="A little caption"><input type="file" name="file" accept="image/*,video/mp4,video/webm" required><button class="primary">Add to memories</button></form><p class="message" id="memory-status"></p></div>
+</div>
+<div class="panel note-panel"><strong>Quick tips</strong><ul><li>Keep uploads under 100 MB each.</li><li>Use MP3 for background music and MP4 for videos.</li><li>For a smooth cinema look, export your final video in 16:9 (for example, 1920 × 1080).</li><li>Audio autoplay is restricted by modern browsers; Diksha can start it using the Music button.</li></ul></div>
+</div>
+<div id="tab-memories" class="tab-page hidden"><div class="panel"><h2>Manage memories</h2><div id="admin-memories" class="admin-list"></div></div></div>
+<div id="tab-feedback" class="tab-page hidden"><div class="panel"><h2>Messages from Diksha</h2><div id="admin-feedback" class="feedback-list"></div></div></div>
+</section>
+</main>
+<script type="module" src="/admin.js"></script>
+</body></html>

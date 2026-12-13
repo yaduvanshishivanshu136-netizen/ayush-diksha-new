@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff0f6">
+  <meta name="description" content="A little world made with love — Ayush and Diksha.">
+  <title>1712 — Ayush × Diksha</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Sacramento&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="flower-drift" aria-hidden="true"><span>🌸</span><span>🌷</span><span>✿</span><span>🌼</span><span>🌸</span><span>❀</span><span>🌷</span><span>✿</span></div>
+  <div class="ambient" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+
+  <main id="gate" class="gate-screen">
+    <div class="gate-card">
+      <div class="tiny-label">A PRIVATE LITTLE UNIVERSE</div>
+      <div class="gate-flower">✿</div>
+      <p class="script">Meri pyari Dikshu</p>
+      <h1>Somewhere between<br><em>you & me</em></h1>
+      <p class="muted">A little surprise is waiting for you.</p>
+      <form id="unlock-form" class="password-form">
+        <label class="sr-only" for="site-password">Secret password</label>
+        <input id="site-password" type="password" inputmode="numeric" maxlength="12" placeholder="Enter our secret code" autocomplete="off" required>
+        <button class="button button-primary" type="submit">Open our world <span>♡</span></button>
+      </form>
+      <p id="gate-error" class="form-message" role="status"></p>
+      <div class="gate-footer">MADE WITH LOVE · 17—12</div>
+    </div>
+  </main>
+
+  <div id="app" class="hidden">
+    <nav class="topbar">
+      <a class="brand" href="#home">A <span>♡</span> D</a>
+      <div class="nav-links">
+        <a href="#story">Our story</a><a href="#memories">Memories</a><a href="#little-fun">Little fun</a><a href="#letter">A letter</a>
+      </div>
+      <button id="music-toggle" class="music-toggle" type="button" aria-label="Toggle music">♫ <span>Music</span></button>
+    </nav>
+
+    <section id="home" class="hero section-wrap">
+      <div class="hero-sparkle">✦　♡　✦</div>
+      <p class="eyebrow">A DAY MADE JUST FOR US</p>
+      <h1 id="welcome-title">Happy Anniversary,<br><em>Dikshu!</em></h1>
+      <p class="hero-copy">If I could collect every beautiful little moment,<br class="desktop-only"> I would still choose the ones with you.</p>
+      <div class="hero-actions"><a class="button button-primary" href="#story">Step into our story ↓</a><a class="text-link" href="#memories">Explore memories</a></div>
+      <div class="hero-art">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="heart-core">♡</div><span class="float-flower f1">✿</span><span class="float-flower f2">✾</span><span class="float-flower f3">❀</span>
+      </div>
+      <div class="scroll-note">SCROLL SLOWLY · THERE ARE SURPRISES AHEAD</div>
+    </section>
+
+    <section id="story" class="section-wrap story-section">
+      <div class="section-heading"><p class="eyebrow">CHAPTER 01</p><h2>Our little <em>story</em></h2><p>Not a perfect story. Just our favourite one.</p></div>
+      <div class="story-grid">
+        <article class="story-card story-main"><span class="story-icon">♡</span><p class="script">Dear Dikshu,</p><h3>You make ordinary days feel like celebrations.</h3><p>Some people become a part of your day. Some become your favourite part of every day. You are my favourite part.</p><span class="card-foot">WITH LOVE, AYUSH</span></article>
+        <article class="quote-card"><span>“</span><p>In a world full of temporary things, you are my favourite constant.</p><small>OUR LITTLE UNIVERSE</small></article>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item"><span class="timeline-dot">♡</span><div><small>THE BEGINNING</small><h3>One hello, a thousand butterflies</h3><p>Every lovely story has a first page.</p></div></div>
+        <div class="timeline-item"><span class="timeline-dot">✿</span><div><small>THE LITTLE THINGS</small><h3>Our laughs, talks and tiny moments</h3><p>The details that make our story ours.</p></div></div>
+        <div class="timeline-item"><span class="timeline-dot">∞</span><div><small>WHAT'S NEXT</small><h3>More memories to make</h3><p>This is one more beautiful chapter, not the last.</p></div></div>
+      </div>
+    </section>
+
+    <section id="anniversary-video" class="section-wrap video-section">
+      <div class="section-heading"><p class="eyebrow">A LITTLE MOVIE</p><h2>Made for <em>you</em></h2><p>A video made with all the love I couldn't fit into words.</p></div>
+      <div class="video-frame">
+        <video id="anniversary-player" controls playsinline preload="metadata"></video>
+        <div id="anniversary-empty" class="media-placeholder"><span>▶</span><b>Your special video will appear here</b><small>Ayush can add it from the admin dashboard.</small></div>
+      </div>
+      <a id="anniversary-download" class="button button-soft hidden" download>Download your video ↓</a>
+    </section>
+
+    <section class="section-wrap cake-section">
+      <div class="section-heading"><p class="eyebrow">A SWEET LITTLE MOMENT</p><h2>Make a <em>wish</em></h2><p>Tap the cake, then blow out the candles.</p></div>
+      <div class="cake-stage">
+        <div class="cake-glow"></div>
+        <div class="candles" id="candles"><button class="candle" aria-label="Blow out candle"><i></i></button><button class="candle" aria-label="Blow out candle"><i></i></button><button class="candle" aria-label="Blow out candle"><i></i></button></div>
+        <div class="cake"><div class="cake-top"></div><div class="cake-slice" aria-hidden="true"></div><div class="cake-layer layer-one"></div><div class="cake-layer layer-two"></div><div class="cake-plate"></div></div>
+        <div class="cake-sprinkles">♡　✿　♡　✿　♡</div>
+      </div>
+      <div class="cake-actions"><button id="cake-cut" class="button button-primary">Cut our cake ♡</button><button id="blow-candles" class="button button-soft">Blow the candles ✨</button></div>
+      <p id="cake-message" class="cake-message">Three little candles. One big wish. Make it count.</p>
+    </section>
+
+    <section id="memories" class="section-wrap memories-section">
+      <div class="section-heading"><p class="eyebrow">CHAPTER 02</p><h2>Little pieces of <em>forever</em></h2><p>Every picture has a story. Every video has a feeling.</p></div>
+      <div id="memory-grid" class="memory-grid"><div class="empty-state">Your memories will bloom here 🌷<small>Upload photos and videos from the admin dashboard.</small></div></div>
+    </section>
+
+    <section id="little-fun" class="section-wrap fun-section">
+      <div class="section-heading"><p class="eyebrow">CHAPTER 03</p><h2>Our little <em>playground</em></h2><p>A few tiny surprises, just for you.</p></div>
+      <div class="fun-grid">
+        <article class="fun-card puzzle-card">
+          <div class="fun-number">01 / MINI GAME</div><h3>Put us back together</h3><p>Solve the little picture puzzle.</p>
+          <div id="puzzle" class="puzzle-board"><div class="puzzle-empty">Upload a memory photo in Admin → Puzzle image, or choose a photo below.</div></div>
+          <label class="upload-local">Choose a puzzle photo<input id="puzzle-file" type="file" accept="image/*"></label>
+          <div class="inline-actions"><button id="shuffle-puzzle" class="button button-soft" disabled>Shuffle puzzle</button><span id="puzzle-status" class="muted small"></span></div>
+        </article>
+        <article class="fun-card scratch-card">
+          <div class="fun-number">02 / SECRET REVEAL</div><h3>A tiny secret for you</h3><p>Scratch the pink surface to reveal what's underneath.</p>
+          <div class="scratch-florals" aria-hidden="true"><span>🌸</span><span>🌷</span><span>✿</span><span>🌼</span><span>❀</span><span>🌸</span></div><div class="scratch-wrap"><div id="scratch-message" class="scratch-message">I LOVE YOU DIKSHU ❤️</div><canvas id="scratch-canvas" aria-label="Scratch to reveal your message"></canvas></div>
+          <button id="reset-scratch" class="button button-soft">Reset surprise ↻</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="cinema" class="section-wrap cinema-section">
+      <div class="section-heading"><p class="eyebrow">CHAPTER 04 · OUR CINEMA</p><h2>One more thing to <em>watch</em></h2><p>A little big-screen moment, saved for you.</p></div>
+      <div class="cinema-frame"><video id="cinema-player" controls playsinline preload="metadata"></video><div id="cinema-empty" class="media-placeholder"><span>16:9</span><b>Your cinematic video goes here</b><small>Upload a landscape video from the admin dashboard.</small></div></div>
+    </section>
+
+    <section id="letter" class="section-wrap letter-section">
+      <div class="letter-paper"><div class="letter-stamp">♡</div><p class="eyebrow">A NOTE FROM AYUSH</p><h2>For my <em>Dikshu</em></h2><p id="final-letter">Every little moment with you becomes a favourite memory. Here's our tiny world, made with lots of love. ❤️</p><div class="letter-sign">Always yours,<br><span>Ayush</span></div></div>
+    </section>
+
+    <section id="feedback" class="section-wrap feedback-section">
+      <div class="section-heading"><p class="eyebrow">ONE LAST LITTLE THING</p><h2>Tell me what you <em>think</em></h2><p>Your words matter more than any surprise.</p></div>
+      <form id="feedback-form" class="feedback-form">
+        <label>How much did you like this little world?</label>
+        <div class="rating" role="radiogroup" aria-label="Rating"><label><input type="radio" name="rating" value="1"><span>♡</span></label><label><input type="radio" name="rating" value="2"><span>♡</span></label><label><input type="radio" name="rating" value="3"><span>♡</span></label><label><input type="radio" name="rating" value="4"><span>♡</span></label><label><input type="radio" name="rating" value="5" checked><span>♡</span></label></div>
+        <label for="favourite">Your favourite part?</label><input id="favourite" name="favourite" maxlength="300" placeholder="The cake, the memories, the puzzle...">
+        <label for="feedback-message">A little message for Ayush</label><textarea id="feedback-message" name="message" rows="4" maxlength="1500" placeholder="Write anything you want..."></textarea>
+        <button class="button button-primary" type="submit">Send my little note ♡</button><p id="feedback-status" class="form-message" role="status"></p>
+      </form>
+    </section>
+
+    <footer class="footer"><div class="footer-heart">♡</div><p class="script">Ayush & Diksha</p><p>Some stories are written in the stars. Ours is written in little moments.</p><small>MADE WITH LOVE · 1712</small><a href="/admin.html" class="admin-link">Admin</a></footer>
+  </div>
+
+  <audio id="background-music" loop preload="none"></audio>
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true"><button id="lightbox-close" aria-label="Close">×</button><div id="lightbox-content"></div></div>
+  <div id="confetti-layer" aria-hidden="true"></div>
+  <script src="/app.js" defer></script>
+</body>
+</html>
